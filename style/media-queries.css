@@ -1,0 +1,124 @@
+@media only screen and (max-width: 1440px) {
+   .box{
+    max-width: 22rem;
+  }
+
+  .content h2{
+    font-size: 3rem;
+  }
+
+  .content p{
+    font-size: .9rem;
+    max-width: 25rem;
+  }
+
+  .content-img img{
+    width: 550px;
+  } 
+}
+
+@media only screen and (max-width: 1024px) {
+   header{
+    position: relative;
+   }
+   
+    .menu{
+    display: none;
+  }
+
+  header .logo{
+    display: block;
+    margin: auto;
+  }
+
+  .content h2{
+    font-size: 1.7rem;
+  }
+
+  .content p{
+    font-size: 0.8rem;
+  }
+
+  .content button{
+    font-size: 0.8rem;
+    padding: 1rem;
+    margin-left: 2rem;
+  }
+
+  .content-img img{
+    width: 450px;
+  }
+
+  .main h2{
+    font-size: 2rem;
+  }
+
+  .box {
+    max-width: 16rem;
+  }
+
+  .box h3{
+    font-size: 1rem;
+  }
+
+  .box img{
+    width: 45px;
+    height: 45px;
+  }
+
+  .box p{
+    font-size: 0.8rem;
+  }
+}
+
+@media only screen and (max-width: 568px) {
+  .logo h1 {
+   font-size: 2.5rem;
+   margin-top: 2rem;
+  }
+
+  main .content{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .content h2 {
+    font-size: 2rem;
+  }
+
+  .content p {
+    font-size: 1rem;
+  }
+
+  .content-img img {
+    display: none;
+  }
+
+  .main h2 {
+    font-size: 1.5rem;
+  }
+
+  .box {
+    max-width: 10rem;
+    padding: 0.5rem;
+  }
+
+  .box h3 {
+    font-size: 0.8rem;
+  }
+
+  .box img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .box p {
+    font-size: 0.7rem;
+  }
+
+  .content button {
+    font-size: 1rem;
+    padding: 0.7rem;
+    margin-left: 0;
+  }
+}
